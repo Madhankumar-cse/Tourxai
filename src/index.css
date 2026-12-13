@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, 'Noto Serif Tamil', 'Noto Serif Devanagari', serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Noto Sans Tamil', 'Noto Sans Devanagari', 'Noto Sans Bengali', 'Noto Sans Telugu', 'Noto Sans Gujarati', 'Noto Nastaliq Urdu', 'Noto Sans Kannada', 'Noto Sans Oriya', 'Noto Sans Malayalam', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Tamil Nadu Heritage Premium Brown Visual Identity Tokens */
+    --tn-sandstone: #FAF4EB;
+    --tn-cream: #FAF4EB;
+    --tn-ivory: #FFFDF8;
+    --tn-beige: #E8DAC8;
+    --tn-surface-muted: #EFE4D4;
+    --tn-espresso: #2A1810;
+    --tn-chocolate: #462A1D;
+    --tn-caramel: #A46434;
+    --tn-caramel-hover: #854E25;
+    --tn-forest: #1F5E3B;
+    --tn-gold: #B88635;
+    --tn-gold-hover: #946822;
+    --tn-ink: #22150E;
+    --tn-ink-muted: #5C4B40;
+    --tn-border: #DFCEB8;
+    --tn-border-strong: #C9B296;
+    --tn-focus-ring: rgba(42, 24, 16, 0.45);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--tn-cream);
+    color: var(--tn-ink);
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--tn-espresso);
+    outline-offset: 2px;
+  }
+}
+
+.scrollbar-none {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes tn-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.tn-skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(223, 206, 184, 0.55) 25%,
+    rgba(255, 253, 248, 0.92) 50%,
+    rgba(223, 206, 184, 0.55) 75%
+  );
+  background-size: 200% 100%;
+  animation: tn-shimmer 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TourX AI — Experience Tamil Nadu",
+  "description": "Full-stack AI tourism platform for Tamil Nadu featuring personalized itinerary planning, dynamic destination balancing, hidden gems discovery, smart budget optimization, and transparent sustainability scoring.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
